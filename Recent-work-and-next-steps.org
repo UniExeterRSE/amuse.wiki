@@ -1,4 +1,4 @@
-** AMUSE/Arepo
+* AMUSE/Arepo
 The Research Software Engineering group at the University of Exeter
 has been working to interface two pieces of computational astronomy,
 AMUSE and Arepo.  We outline recent contributions by Stephen Cook, and
@@ -8,10 +8,10 @@ examples from Arepo to be run through AMUSE, albeit with restrictions.
 This work was funded by DiRAC.
 
 
-*** Progress Report and Next Steps
+** Progress Report and Next Steps
 These notes were discussed at a close-out meeting on <2022-12-22 Thu>.
 
-**** Progress
+*** Progress
 The principal progress made to date was to get two Arepo examples
 running through AMUSE, namely a /collisionless galaxy (3D)/ and a /Noh
 (3D)/ problem.  In the following text we outline the steps taken to
@@ -32,7 +32,7 @@ the 3D collisionless galaxy Arepo example running in AMUSE:
    not added to source control, only a placeholder file).
  - Write a python script to run the example simulation and plot the
    positions of a subset of the particles.
-***** Noh Example
+**** Noh Example
 In addition to the steps taken above, the following bullet-points
 highlight the steps taken to enable the Noh 3D example running through
 AMUSE:
@@ -46,10 +46,10 @@ AMUSE:
    ICs file (again, binary file not included in source control).
  - Write a second python script to run the example simulation and plot
    the position and relative density of a subset of particles.
-***** Current Limitations
+**** Current Limitations
 Perhaps the most pressing limitations of the current code is the
 incomplete interface and the hard-coded aspects of the two examples.
-****** Interface
+***** Interface
 In its current form, the interface is incomplete - functions to modify
 particles have yet to be written for creating, updating and deleting
 particles.
@@ -73,7 +73,7 @@ put into a "set parameters" interface function.  The parameter set for
 the Noh 3D example has been put into a separate interface function.
 In each case, this can be considered part of the "incomplete
 interface" issue.
-****** Other Limitations
+***** Other Limitations
 There are a number of other limitation which have yet to be explored.
 One such example is the snapshots created by Arepo, specifically HDF5
 snapshots, which do not currently work (although it is not expected
@@ -85,7 +85,7 @@ this includes the co-moving frame of reference, mentioned above.
 There may be scope to change a limited number of the Arepo ~IFDEF~
 compiler flags to runtime flags.  Otherwise, there may be a set of
 different AMUSE workers for different sets of Arepo flags.
-***** Potential Next Steps
+**** Potential Next Steps
  - Populate the remaining interface functions.
  - Address the inconsistent error-codes.
  - Allow for fine-grained control of the parameters, but with default
